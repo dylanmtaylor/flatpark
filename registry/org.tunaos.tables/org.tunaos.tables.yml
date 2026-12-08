@@ -32,9 +32,9 @@ modules:
         filename: tables.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/tuna-os/gtk-office-suite/releases/download/v2.1.124/tables-x86_64.tar.gz
-        sha256: 599625a4287902275d552697df99354c43d945565a8c7d1ccd7bb4b27ae64118
-        size: 25880392
+        url: https://github.com/tuna-os/gtk-office-suite/releases/download/v2.1.126/tables-x86_64.tar.gz
+        sha256: b413d3d0b1c6257c2f61750102d78b77ab0bf08863077258fa58071c2d04a441
+        size: 25875360
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
