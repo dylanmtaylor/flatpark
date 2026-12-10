@@ -58,9 +58,9 @@ modules:
         filename: openxplorer.deb
         only-arches:
           - x86_64
-        url: https://github.com/AKolenda/openxplorer/releases/download/v2.0.29/openxplorer_2.0.29_all.deb
-        sha256: 2697466b7eb5415333d77f6a2de677dadb55fdb490fb5dc27348d37572e721f7
-        size: 10038024
+        url: https://github.com/AKolenda/openxplorer/releases/download/v2.1.1/openxplorer_2.1.1_all.deb
+        sha256: 037fcbd0ffc18bab41e58858578f54842a71a2f965c757ae33a6c0b63a76995a
+        size: 12677816
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

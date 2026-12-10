@@ -29,9 +29,9 @@ modules:
         filename: app.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/JumpLink/beifahrer/releases/download/v0.1.36/beifahrer-0.1.36-linux-x86_64-flatpak.tar.gz
-        sha256: 4f1be3726fc0b7488b0c3504e7cd221e594371e9045d8b5871965d4661eba585
-        size: 598453
+        url: https://github.com/JumpLink/beifahrer/releases/download/v0.1.39/beifahrer-0.1.39-linux-x86_64-flatpak.tar.gz
+        sha256: 9b8b756a2835291421d1facf613ccb564de475e87f287eb7c392e64c962a1042
+        size: 585672
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

@@ -68,9 +68,9 @@ modules:
         filename: bedrock-on-linux.AppImage
         only-arches:
           - x86_64
-        url: https://github.com/Wyze3306/BedrockOnLinux/releases/download/v3.0.0/BedrockOnLinux-3.0.0-x86_64.AppImage
-        sha256: 92bb5dcce50b242d48c4c044a894f5fcf47a73ecf62e6bcd0f3aa2fb27b3d35a
-        size: 175770104
+        url: https://github.com/Wyze3306/BedrockOnLinux/releases/download/v3.0.2/BedrockOnLinux-3.0.2-x86_64.AppImage
+        sha256: 807f5b2aba78915bd6a8fd17f6c91f7ed3ac63e8702403af6b4b4cd03e574d4b
+        size: 176294392
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
