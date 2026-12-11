@@ -32,16 +32,16 @@ modules:
         filename: tastytrade.deb
         only-arches:
           - x86_64
-        url: https://download.tastytrade.com/desktop-2.0/tastytrade-linux-amd64-0.80.1.deb
-        sha256: ceab9b9db00e2128aa9d8c0705384920bda29c8a51dda35680773badaf827400
-        size: 135179136
+        url: https://download.tastytrade.com/desktop-2.0/tastytrade-linux-amd64-0.82.1.deb
+        sha256: 3731e148a3445ee17790162ccab998fbc4542340947fb58a48c26aa4784723fe
+        size: 135236256
       - type: extra-data
         filename: tastytrade.deb
         only-arches:
           - aarch64
-        url: https://download.tastytrade.com/desktop-2.0/tastytrade-linux-arm64-0.80.1.deb
-        sha256: 810f451811d7a5bcc39c2b4f986102e8cdf4a20c8d95d9e9a8f0fa33565fe6d7
-        size: 129971636
+        url: https://download.tastytrade.com/desktop-2.0/tastytrade-linux-arm64-0.82.1.deb
+        sha256: b403ada19ea5e1d568a45bbe33fb0c220163d8300b0c101fe8f0028e85bc39af
+        size: 130029772
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

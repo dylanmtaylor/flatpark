@@ -66,16 +66,16 @@ modules:
         filename: cc-haha.deb
         only-arches:
           - x86_64
-        url: https://github.com/NanmiCoder/cc-haha/releases/download/v0.9.3/Claude-Code-Haha-0.9.3-Linux-x64.deb
-        sha256: 0bbc8bc05a9427b904b583cfb18f497bcad042e81cab3326cbaf6e709ef00712
-        size: 255709676
+        url: https://github.com/NanmiCoder/cc-haha/releases/download/v0.9.5/Claude-Code-Haha-0.9.5-Linux-x64.deb
+        sha256: 019d21a1e35d26a5584cf6780c89362b5a723ca2543699f157267cdb1dc85beb
+        size: 256081780
       - type: extra-data
         filename: cc-haha.deb
         only-arches:
           - aarch64
-        url: https://github.com/NanmiCoder/cc-haha/releases/download/v0.9.3/Claude-Code-Haha-0.9.3-Linux-arm64.deb
-        sha256: 686b567419930860db97aa8c2e32f82430c99a5c9d03dc10ffa7d488d56bba55
-        size: 244688556
+        url: https://github.com/NanmiCoder/cc-haha/releases/download/v0.9.5/Claude-Code-Haha-0.9.5-Linux-arm64.deb
+        sha256: 9f3dd435d863cf87c8f78185049f15cfeee3000d19c2ae39ce00dfda2cf96595
+        size: 244875656
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

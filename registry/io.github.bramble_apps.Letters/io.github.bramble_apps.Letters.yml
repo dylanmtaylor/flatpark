@@ -84,9 +84,9 @@ modules:
         filename: letters.AppImage
         only-arches:
           - x86_64
-        url: https://github.com/bramble-apps/bramble-office/releases/download/v0.6.2/Letters-x86_64.AppImage
-        sha256: 8f7bb88e01d74f440f72fc9ebd8765495bc393d74d12ef56b178f52ad75d53a0
-        size: 45750776
+        url: https://github.com/bramble-apps/bramble-office/releases/download/v0.6.4/Letters-x86_64.AppImage
+        sha256: 4540b9eaeb1e7d6b1c49ce180eb99450d4057ee99eeda6478b16ae880f5c6545
+        size: 50223608
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

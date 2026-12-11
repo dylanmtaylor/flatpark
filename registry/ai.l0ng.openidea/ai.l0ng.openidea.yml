@@ -57,16 +57,16 @@ modules:
         filename: openidea.deb
         only-arches:
           - x86_64
-        url: https://github.com/l0ng-ai/openidea/releases/download/v0.1.57/OpenIDEA_0.1.57_amd64.deb
-        sha256: 1ee415c6e1b39197cc54495d254b3aa54988eede84d2386967d80cf77820d93f
-        size: 105136824
+        url: https://github.com/l0ng-ai/openidea/releases/download/v0.1.59/OpenIDEA_0.1.59_amd64.deb
+        sha256: da78cdef462fb33e62c8e62fbb3790e9854174b57972f11e2c4e8e51ee21d80f
+        size: 94407520
       - type: extra-data
         filename: openidea.deb
         only-arches:
           - aarch64
-        url: https://github.com/l0ng-ai/openidea/releases/download/v0.1.57/OpenIDEA_0.1.57_arm64.deb
-        sha256: 1a4352c2b29fefde5838534723f2fa1d83da48498ea8e9e6204407cd652a4b6f
-        size: 101941252
+        url: https://github.com/l0ng-ai/openidea/releases/download/v0.1.59/OpenIDEA_0.1.59_arm64.deb
+        sha256: 33456b543d5bebad74469931a5a35cf19da073b47ffc701d5735ccedbbde667a
+        size: 91051046
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

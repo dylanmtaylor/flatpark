@@ -80,16 +80,16 @@ modules:
         filename: chatgpt.deb
         only-arches:
           - x86_64
-        url: https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1201.41126_amd64.deb
-        sha256: d36ae731696996058332c2b03961c19e752e5c33015d425b8068c25f87695aa6
-        size: 492303866
+        url: https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.22210_amd64.deb
+        sha256: 80ed3f1ca4cc4f3e7cc7d8c47bc3ecf834bce2e66a7dae156710153631c287ba
+        size: 532266242
       - type: extra-data
         filename: chatgpt.deb
         only-arches:
           - aarch64
-        url: https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1201.41126_arm64.deb
-        sha256: d7bb5810b4f79c50b9cb6af1e7841ab6b202ea8593f80f02e103d68a86604c5b
-        size: 480064482
+        url: https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.22210_arm64.deb
+        sha256: e752bb239787c772c6dc896a33de677618c74500ae0b1dafe6b633c3d628d25c
+        size: 515210782
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

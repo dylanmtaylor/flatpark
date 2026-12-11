@@ -85,16 +85,16 @@ modules:
         filename: code.deb
         only-arches:
           - x86_64
-        url: https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code_1.149.0-1796167719_amd64.deb
-        sha256: 8a0c1d93050d34d35efee5814ac69b55f14ff175f5f05ebfde448850b0f3ad72
-        size: 287782630
+        url: https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code_1.150.0-1796795979_amd64.deb
+        sha256: 62f0f3444fd6da00b5cbb5112e35c32d974913be7d19aa9c3b42eafc20dd706e
+        size: 261846202
       - type: extra-data
         filename: code.deb
         only-arches:
           - aarch64
-        url: https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code_1.149.0-1796167586_arm64.deb
-        sha256: f17218b7b90e88deabddf283e3969cc26c7d43e75a6e2bfb711adbc88e643e99
-        size: 259989062
+        url: https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code_1.150.0-1796796028_arm64.deb
+        sha256: 1993b01db5776d0bdfa79244ff74debd0328fa37ce0f99260bc58532a74825a3
+        size: 235474198
       - type: extra-data
         filename: host-spawn
         only-arches:
