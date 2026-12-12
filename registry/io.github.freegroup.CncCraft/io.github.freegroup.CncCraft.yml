@@ -33,9 +33,9 @@ modules:
         filename: cnccraft.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/freegroup/CncCraft/releases/download/v2.10.0/CncCraft-2.10.0-linux-x86_64.tar.gz
-        sha256: a59164277025cb76f0160135627c4480e275e87ef8b168490a9336ec9f73023f
-        size: 12578192
+        url: https://github.com/freegroup/CncCraft/releases/download/v2.26.0/CncCraft-2.26.0-linux-x86_64.tar.gz
+        sha256: 370bcfb9e26a2419eae7c4244c7b5a4bb3d72cef0cbad667ed79b12c08fa4b7d
+        size: 17057925
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

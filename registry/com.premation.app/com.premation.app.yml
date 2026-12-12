@@ -60,9 +60,9 @@ modules:
         filename: premation.AppImage
         only-arches:
           - x86_64
-        url: https://github.com/isroil01/premation/releases/download/v1.2.6/Premation-Linux-x86_64.AppImage
-        sha256: 39f6e4f7e95c8bff5c53ab3f4ce8093336a237ddd246e1f8f1776224e5f08d91
-        size: 430865989
+        url: https://github.com/isroil01/premation/releases/download/v1.2.8/Premation-Linux-x86_64.AppImage
+        sha256: 82ee107783acc8022070eeb8f71abeebbbe4baa3a2706aa4ae2ee14f4839f778
+        size: 435683899
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
