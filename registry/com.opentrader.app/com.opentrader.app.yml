@@ -32,9 +32,9 @@ modules:
         filename: opentrader.deb
         only-arches:
           - x86_64
-        url: https://github.com/deepentropy/opentrader/releases/download/v0.5.8/OpenTrader_0.5.8_linux_amd64.deb
-        sha256: 3cd4358d65a3487f537e340a95e3b22206848511abe6f6074e3fc153db1c4d5b
-        size: 32008768
+        url: https://github.com/deepentropy/opentrader/releases/download/v0.6.5/OpenTrader_0.6.5_linux_amd64.deb
+        sha256: b76ae50f72bcb883b8b9c0ac2a301ae484f6e327cc4363008b83f221d2b02228
+        size: 32251654
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

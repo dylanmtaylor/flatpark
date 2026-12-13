@@ -53,9 +53,9 @@ modules:
         filename: openwork.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/different-ai/openwork/releases/download/v0.18.76/openwork-linux-x64-0.18.76.tar.gz
-        sha256: 7a564513d89fe92f83a57d8ae7da9b8028aaf0cbf950e22d54a0a3a294fae281
-        size: 404439951
+        url: https://github.com/different-ai/openwork/releases/download/v0.18.79/openwork-linux-x64-0.18.79.tar.gz
+        sha256: ed9a2320cbd73fdd9afb2985118f2658dcdfe073d0fad5cbf0a3d5218e4f286a
+        size: 404507241
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
