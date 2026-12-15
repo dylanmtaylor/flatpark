@@ -45,16 +45,16 @@ modules:
         filename: texturecraft.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/storytold/texturecraft/releases/download/v0.6.1/texturecraft-0.6.1-linux-x86_64.tar.gz
-        sha256: e17d14a1ebb9f611da461708c29888750f982fdd7f0cd11e1690ec4a84068600
-        size: 43027525
+        url: https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.tar.gz
+        sha256: f60e0afed85e8a9a8eac5d8f880f1e0762c04ea36733cc2bd65ff2beac1e2d4e
+        size: 71245679
       - type: extra-data
         filename: texturecraft.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/storytold/texturecraft/releases/download/v0.6.1/texturecraft-0.6.1-linux-aarch64.tar.gz
-        sha256: 57e69b79f02ddb196f28708a94b38c0777fdbe6afcf35d88735e4ec831c31288
-        size: 41234845
+        url: https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.tar.gz
+        sha256: f7d1efa88cf9c5186a46c7efb83a7dc6e3c92fd84e3792705f4f0e4ac09f2e47
+        size: 67693963
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

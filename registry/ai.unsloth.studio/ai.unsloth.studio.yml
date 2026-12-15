@@ -50,9 +50,9 @@ modules:
         filename: app.deb
         only-arches:
           - x86_64
-        url: https://github.com/unslothai/unsloth/releases/download/v0.1.929-beta/Unsloth-Desktop-Ubuntu.deb
-        sha256: 859c9f14e679b9172dd4f598ab1a5e7afbd444661472fd8ac7b36a2f64726233
-        size: 24386210
+        url: https://github.com/unslothai/unsloth/releases/download/v0.1.934-beta/Unsloth-Desktop-Ubuntu.deb
+        sha256: b0b71c60263fb709ac918fb1526a9292c8ec8d44d5c1673fdf5a33ff9b80ade8
+        size: 24978178
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
