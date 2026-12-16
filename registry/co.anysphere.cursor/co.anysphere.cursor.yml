@@ -71,16 +71,16 @@ modules:
         filename: cursor.deb
         only-arches:
           - x86_64
-        url: https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/linux/x64/deb/amd64/deb/cursor_3.33.23_amd64.deb
-        sha256: a749006ac3349fba0f3563412e746d63cfc45ed503b7e7ee57a3b74e2cdfbd80
-        size: 224506744
+        url: https://downloads.cursor.com/production/212f328bc5d0111a7380463c78912885b648b440/linux/x64/deb/amd64/deb/cursor_3.35.4_amd64.deb
+        sha256: 2262b4d8ca8635b482eb952d1ce113e3ee4aa535bf41ecdbc2a1e1f8bd9ff2cd
+        size: 192177384
       - type: extra-data
         filename: cursor.deb
         only-arches:
           - aarch64
-        url: https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/linux/arm64/deb/arm64/deb/cursor_3.33.23_arm64.deb
-        sha256: 3259ca461333f27f99093982c89e009f3d5b1674ae666fdbd77b446013276ac8
-        size: 197158304
+        url: https://downloads.cursor.com/production/212f328bc5d0111a7380463c78912885b648b440/linux/arm64/deb/arm64/deb/cursor_3.35.4_arm64.deb
+        sha256: 8453878c51c04c7cd98f4bda1ecf59bffc3bac02860b973ffe2a693709167c48
+        size: 166666036
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
