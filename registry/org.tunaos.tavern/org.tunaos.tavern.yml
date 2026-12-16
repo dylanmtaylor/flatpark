@@ -75,9 +75,9 @@ modules:
         filename: tavern.AppImage
         only-arches:
           - x86_64
-        url: https://github.com/tuna-os/Tavern/releases/download/v0.1.66/Tavern-Linux.AppImage
-        sha256: 14c4357e5a338cc6e48c6fd0a8caf4834392bab34b9f937335308be8d0dd72e3
-        size: 23308792
+        url: https://github.com/tuna-os/Tavern/releases/download/v0.1.70/Tavern-Linux.AppImage
+        sha256: bc60116e929ebfebfab7e2e76929ffd41f45b831160c1e45821acbdde5a3edd2
+        size: 23316984
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
