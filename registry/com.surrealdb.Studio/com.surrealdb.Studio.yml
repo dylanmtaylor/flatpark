@@ -45,16 +45,16 @@ modules:
         filename: app.deb
         only-arches:
           - x86_64
-        url: https://download.surrealdb.com/studio/v1.17.0/surrealdb-studio_1.17.0_amd64.deb
-        sha256: ec34d4411594d40e3af9606214c76f843b83308afdf327e0c044d9011f0edaef
-        size: 109602544
+        url: https://download.surrealdb.com/studio/v1.19.0/surrealdb-studio_1.19.0_amd64.deb
+        sha256: d8d0ac754b1b5efa4bdc8b14b86d0a44077e8a1dea40b3cc7252e5414bf9c758
+        size: 110266456
       - type: extra-data
         filename: app.deb
         only-arches:
           - aarch64
-        url: https://download.surrealdb.com/studio/v1.17.0/surrealdb-studio_1.17.0_arm64.deb
-        sha256: 755b03c46c6fc54f35c06cf4b9f437ab7fda717f2b1e3afae573bc477fa4e112
-        size: 104526536
+        url: https://download.surrealdb.com/studio/v1.19.0/surrealdb-studio_1.19.0_arm64.deb
+        sha256: 904b2c80a82dc3f2ccc1f89091c2b194d9d6395cacd67f36ce60fd89c88e79fa
+        size: 105325396
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
