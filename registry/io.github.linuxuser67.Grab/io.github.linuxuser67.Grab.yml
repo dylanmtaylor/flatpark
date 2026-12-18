@@ -51,16 +51,16 @@ modules:
         filename: grab.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/Linuxuser67/Grab/releases/download/6.6.7/Grab-6.6.7-linux-x86_64.tar.gz
-        sha256: d4b5fef97bccb5a735b9281d28992a6ea588ae319d34307c1711267701c44116
-        size: 10509575
+        url: https://github.com/Linuxuser67/Grab/releases/download/v6.7.0/Grab-6.7.0-linux-x86_64.tar.gz
+        sha256: faaeccb104ba47a1eb6160b6ba9d2371feab2280bd41f23ef88f7025d2eb5697
+        size: 10795338
       - type: extra-data
         filename: grab.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/Linuxuser67/Grab/releases/download/6.6.7/Grab-6.6.7-linux-aarch64.tar.gz
-        sha256: 96d2a1c83a43ec32a689f540759eb99f19c47730795bde95539b1321a7216dcc
-        size: 9806137
+        url: https://github.com/Linuxuser67/Grab/releases/download/v6.7.0/Grab-6.7.0-linux-aarch64.tar.gz
+        sha256: 16b3e1e019541d85ebfc7fcfa82ac223f8eaffa7f7a7b72f960c9ec27bf65b83
+        size: 10066266
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

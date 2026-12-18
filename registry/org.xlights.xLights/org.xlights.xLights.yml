@@ -97,9 +97,9 @@ modules:
         filename: xlights.AppImage
         only-arches:
           - x86_64
-        url: https://github.com/xLightsSequencer/xLights/releases/download/2026.21/xLights-2026.21-x86_64.AppImage
-        sha256: 28d7e63364fad1c0f82e9006fc16439cd74fa78690eec9040443609df8f125ce
-        size: 140827128
+        url: https://github.com/xLightsSequencer/xLights/releases/download/2026.23/xLights-2026.23-x86_64.AppImage
+        sha256: 366f8a72d144e562ba661975831267e302f59bea1191609ec25365db6c7565cc
+        size: 143976952
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
