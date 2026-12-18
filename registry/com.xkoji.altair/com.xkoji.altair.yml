@@ -44,9 +44,9 @@ modules:
         filename: app.deb
         only-arches:
           - x86_64
-        url: https://github.com/altair-graphql/altair/releases/download/v8.5.12/altair_8.5.12_amd64_linux.deb
-        sha256: 6e64861e6556a397d55d7bf9c17d9bd0c51594045ff072b8d296fff300f8b971
-        size: 137717320
+        url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_amd64_linux.deb
+        sha256: 313fcbfb2cb13ca3f82952a200e0f96b65323b13d72b70693daa4e32fc5c02d9
+        size: 138575564
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

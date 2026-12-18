@@ -38,9 +38,9 @@ modules:
         filename: Antigravity.tar.gz
         only-arches:
           - x86_64
-        url: https://storage.googleapis.com/antigravity-public/antigravity-hub/2.38.0-4725664708952064/linux-x64/Antigravity.tar.gz
-        sha256: 7e4ab69b1e5074faf438ec66916bc5a1ece3405447fe1d3815b20ebdee4fe07b
-        size: 215710606
+        url: https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.3-4519145484713984/linux-x64/Antigravity.tar.gz
+        sha256: f807912584b54b3f0757c9b26e305bd338cd3c71ee29f34145e32441ae0b2cdd
+        size: 228465491
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
