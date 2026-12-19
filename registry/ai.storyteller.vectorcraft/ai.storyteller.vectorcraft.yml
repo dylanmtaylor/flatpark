@@ -85,16 +85,16 @@ modules:
         filename: vectorcraft.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.tar.gz
-        sha256: 41d607979bdbe012f8cd601ea23762123026a4db0ed4471aaee82d1146331037
-        size: 228289563
+        url: https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-linux-x86_64.tar.gz
+        sha256: 46af105429dbf799e1150123ed19e40c546ecfe2a77a9b790a29b7438ce48691
+        size: 283589888
       - type: extra-data
         filename: vectorcraft.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.tar.gz
-        sha256: 2abdb2e96884b3a0ff21716a652544b95e2b14ef6dff8b6e726b475ac3fb3c2a
-        size: 217017999
+        url: https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-linux-aarch64.tar.gz
+        sha256: 1fe0ce226ff060a694762975246077a7e8f7aa31dd84241a8fd81adcc60417bc
+        size: 269503040
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
