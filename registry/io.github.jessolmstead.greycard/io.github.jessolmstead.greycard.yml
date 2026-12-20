@@ -41,9 +41,9 @@ modules:
         filename: greycard.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/jessolmstead/greycard/releases/download/v0.13.1/greycard-0.13.1-x86_64-linux.tar.gz
-        sha256: e288601f096ad5e115ac90c5beb9a094c4a708f766d38717ad81517c47797935
-        size: 69685238
+        url: https://github.com/jessolmstead/greycard/releases/download/v0.14.1/greycard-0.14.1-x86_64-linux.tar.gz
+        sha256: 2c8ae9dacbfdb48cad1b725eaefc773a9529e480048e4be02f5ee76e8eb3a782
+        size: 73672168
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

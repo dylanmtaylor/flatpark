@@ -61,16 +61,16 @@ modules:
         filename: app.deb
         only-arches:
           - x86_64
-        url: https://github.com/vicanso/zedis/releases/download/v0.18.0/zedis-linux-x86_64.deb
-        sha256: 1adb5dcb33c2fb8c562875995b3d8a759d12230c8166ba18da15b3c2c49611a9
-        size: 18315640
+        url: https://github.com/vicanso/zedis/releases/download/v0.20.0/zedis-linux-x86_64.deb
+        sha256: 578b6a811037b4310db829f5b230a1d0984246dcd265eeea71b68a775c3e8111
+        size: 19217704
       - type: extra-data
         filename: app.deb
         only-arches:
           - aarch64
-        url: https://github.com/vicanso/zedis/releases/download/v0.18.0/zedis-linux-aarch64.deb
-        sha256: 4662b7f7f9024d57f32f4cb95bb44bc709d0c2f3a4cef35db35d9b7fc000721f
-        size: 16601728
+        url: https://github.com/vicanso/zedis/releases/download/v0.20.0/zedis-linux-aarch64.deb
+        sha256: 3d2de6079d8ec80ad795bc0cec0ef00719ddd807e8987e8b875ac515567afe89
+        size: 17486392
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
