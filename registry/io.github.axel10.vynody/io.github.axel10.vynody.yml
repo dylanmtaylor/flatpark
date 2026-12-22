@@ -74,9 +74,9 @@ modules:
         filename: vynody-linux.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/axel10/vynody/releases/download/3.9.0/vynody-linux-3.9.0-1.tar.gz
-        sha256: 3e94d1a1d892fb89f5d71048e528a92cde42235daa7f6bf02b0a144af1f0c742
-        size: 28621495
+        url: https://github.com/axel10/vynody/releases/download/3.11.7/vynody-linux-3.11.7-1.tar.gz
+        sha256: 4c164bcd9ff29597ec987bdaa61a838009b7e51a3b44987d1a0f60a206e6c20f
+        size: 30096662
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

@@ -85,9 +85,9 @@ modules:
         filename: values.AppImage
         only-arches:
           - x86_64
-        url: https://github.com/bramble-apps/bramble-office/releases/download/v0.6.2/Values-x86_64.AppImage
-        sha256: 0eb8a6b84bddba9f513a3e926ed5ec1313660398e17e6f44166363bc682f46fe
-        size: 47016440
+        url: https://github.com/bramble-apps/bramble-office/releases/download/v0.6.8/Values-x86_64.AppImage
+        sha256: f0b05ef0f6b2df1f5dd81644fa6f0c6b5288b0820ec8dbf5d45f08b82d862f8d
+        size: 48138744
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

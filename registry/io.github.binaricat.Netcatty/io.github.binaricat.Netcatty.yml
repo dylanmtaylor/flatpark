@@ -60,16 +60,16 @@ modules:
         filename: netcatty.deb
         only-arches:
           - x86_64
-        url: https://github.com/binaricat/Netcatty/releases/download/v1.2.2/Netcatty-1.2.2-linux-amd64.deb
-        sha256: 6eaf85a05d050a31c03322c2d81a5458bdce5439d2c331880f2c33b9cf4e92a5
-        size: 163847022
+        url: https://github.com/binaricat/Netcatty/releases/download/v1.2.4/Netcatty-1.2.4-linux-amd64.deb
+        sha256: 8aae00c109bb6c4dee1fd10d791aec4cd17ecea7022456187dab5f498bd4c2b4
+        size: 164339572
       - type: extra-data
         filename: netcatty.deb
         only-arches:
           - aarch64
-        url: https://github.com/binaricat/Netcatty/releases/download/v1.2.2/Netcatty-1.2.2-linux-arm64.deb
-        sha256: c94bdb396f7d42f75e76799bbfc52e7a1b79efeaa9f1376a20293e4bb970369c
-        size: 163366656
+        url: https://github.com/binaricat/Netcatty/releases/download/v1.2.4/Netcatty-1.2.4-linux-arm64.deb
+        sha256: 4ee780b36ad83011051c8d9d86b13e1b7a2f36fb382d976a23acccec4ace0818
+        size: 163854228
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
