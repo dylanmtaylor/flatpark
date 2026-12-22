@@ -74,9 +74,9 @@ modules:
         filename: hermes-light.AppImage
         only-arches:
           - x86_64
-        url: https://github.com/tunix/hermes-desktop-light/releases/download/hermes-desktop-v0.23.3/HermesLight-0.23.3-linux-x86_64.AppImage
-        sha256: c026db97dabc66781e9b342ae37d6b6e193dd71f802e683c92c243ad80a84e4b
-        size: 144044636
+        url: https://github.com/tunix/hermes-desktop-light/releases/download/hermes-desktop-v1.0.8/HermesLight-1.0.8-linux-x86_64.AppImage
+        sha256: e7848a76eb894cf861ac64aeae4f52cf9f54d540c340e3c4cc2c2aa4abc37b7e
+        size: 138282636
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

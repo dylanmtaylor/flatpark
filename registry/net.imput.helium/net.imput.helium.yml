@@ -70,16 +70,16 @@ modules:
         filename: helium-x86_64.tar.xz
         only-arches:
           - x86_64
-        url: https://github.com/imputnet/helium-linux/releases/download/0.22.7.1/helium-0.22.7.1-x86_64_linux.tar.xz
-        sha256: 793ccefe1c1890230adcd8da7f7b2dc993ebb3ad60cd175921cdc5778207dccd
-        size: 135585816
+        url: https://github.com/imputnet/helium-linux/releases/download/0.23.4.1/helium-0.23.4.1-x86_64_linux.tar.xz
+        sha256: 05ecfa04c5a3297046156afccb72c3962d2108fa46d9566399e03a763d3fd3fa
+        size: 133325748
       - type: extra-data
         filename: helium-arm64.tar.xz
         only-arches:
           - aarch64
-        url: https://github.com/imputnet/helium-linux/releases/download/0.22.7.1/helium-0.22.7.1-arm64_linux.tar.xz
-        sha256: 058c62cdef4a96c46b6d7dec2594ce834d79ca4f966a0c61d8bb72736d26b0cb
-        size: 119108728
+        url: https://github.com/imputnet/helium-linux/releases/download/0.23.4.1/helium-0.23.4.1-arm64_linux.tar.xz
+        sha256: 3a7c85705098e1cf9ec539686e954a7eab4ab1a639402d1f1bd9e52410bb410f
+        size: 117913620
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

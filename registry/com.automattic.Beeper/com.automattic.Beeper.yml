@@ -86,16 +86,16 @@ modules:
         filename: beeper.AppImage
         only-arches:
           - x86_64
-        url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.386-x86_64.AppImage
-        sha256: 09ab14c727903418015a22e7ee50078c899df9caaf86c48a926b5563d89a5837
-        size: 190460929
+        url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.448-x86_64.AppImage
+        sha256: 9559122091044e98f7ca6013e6b517dcc278b74647c1cdeb08de08ae823addbc
+        size: 182011217
       - type: extra-data
         filename: beeper.AppImage
         only-arches:
           - aarch64
-        url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.386-arm64.AppImage
-        sha256: c7d602425554723b41d511a843ad76be107df9e517f9eac8723944448d7e15f8
-        size: 182712538
+        url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.448-arm64.AppImage
+        sha256: 59735d94dcb9bb8dca76056d88994fff9559d72488d18fff78103378f44104b7
+        size: 173474127
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

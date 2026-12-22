@@ -49,16 +49,16 @@ modules:
         filename: solidcraft.deb
         only-arches:
           - x86_64
-        url: https://github.com/tangency-labs/solidcraft/releases/download/v0.56.0/solidcraft-0.56.0-linux-x86_64.deb
-        sha256: 79714b67f20e99f474023d99220cfcb607b02bea3757fd5e587abafcaf505d5e
-        size: 154206086
+        url: https://github.com/tangency-labs/solidcraft/releases/download/v0.69.2/solidcraft-0.69.2-linux-x86_64.deb
+        sha256: 97268b67afa135487399d727f29a13a88a28983655326479a6fdcab8df8c0870
+        size: 193633206
       - type: extra-data
         filename: solidcraft.deb
         only-arches:
           - aarch64
-        url: https://github.com/tangency-labs/solidcraft/releases/download/v0.56.0/solidcraft-0.56.0-linux-aarch64.deb
-        sha256: 200d980b4f13607084dc21a32b4b0b054dff8b92c998ff695bc287cbf6a6e050
-        size: 132389926
+        url: https://github.com/tangency-labs/solidcraft/releases/download/v0.69.2/solidcraft-0.69.2-linux-aarch64.deb
+        sha256: 78908e44aa1f40f4dd23c3b507e297f4ae12d29e21bd8b70e42ce424806efa57
+        size: 166374012
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

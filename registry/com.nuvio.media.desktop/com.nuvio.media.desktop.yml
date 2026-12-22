@@ -91,9 +91,9 @@ modules:
         filename: nuvio.deb
         only-arches:
           - x86_64
-        url: https://github.com/NuvioMedia/NuvioDesktop/releases/download/0.1.41-alpha/Nuvio-Linux-x86_64-0.1.41-alpha.deb
-        sha256: e04322923c233925b400bc72bb5fb1259f33490a5afe6795b09810b963bbb05e
-        size: 146755128
+        url: https://github.com/NuvioMedia/NuvioDesktop/releases/download/0.1.44-beta/Nuvio-Linux-x86_64-0.1.44-beta.deb
+        sha256: f9ae4c005643722cb7a7e78a8bfcb00f1b30f46d0f74b8c6ac05df389d2e524c
+        size: 162785234
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

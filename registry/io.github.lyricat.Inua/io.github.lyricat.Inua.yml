@@ -74,16 +74,16 @@ modules:
         filename: inua.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/lyricat/inua/releases/download/v0.1.45/inua_linux_amd64.tar.gz
-        sha256: 4abe3c88e5afe1581669bdc2401fad9cb28298e08cd333a9ed3f4230bea0c999
-        size: 145845488
+        url: https://github.com/lyricat/inua/releases/download/v0.1.47/inua_linux_amd64.tar.gz
+        sha256: c7e1735f7eb3409e94d61d1f3f909b8550470249c2283c3430676a84445dc8f2
+        size: 145975014
       - type: extra-data
         filename: inua.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/lyricat/inua/releases/download/v0.1.45/inua_linux_arm64.tar.gz
-        sha256: 43b9fcd138ec44cd535cb437aeb04f87f9960c70f0a17131a4dcf621a3bc0e46
-        size: 135096726
+        url: https://github.com/lyricat/inua/releases/download/v0.1.47/inua_linux_arm64.tar.gz
+        sha256: b8da366f2612028cd60815b05529eaa3effa2ec2c12f8fbc8e570fb065330d0f
+        size: 135197142
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

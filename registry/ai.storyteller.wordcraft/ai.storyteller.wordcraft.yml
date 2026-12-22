@@ -83,16 +83,16 @@ modules:
         filename: wordcraft.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.tar.gz
-        sha256: 346ef3944f238783afbaff5eb4f48cda1a01a2429505b3b4104a5b40eeb8cfb2
-        size: 167039679
+        url: https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-x86_64.tar.gz
+        sha256: c2528a92a18eed37bd19439323cf86fb67d05088b5c9ef925a5105c2e9b5dde7
+        size: 173578039
       - type: extra-data
         filename: wordcraft.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.tar.gz
-        sha256: 88143a81ffb190cf7885ad14cb441e06d9bc749c20f673cc01195e5782391683
-        size: 160923641
+        url: https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-aarch64.tar.gz
+        sha256: ccc5fe7b0b705c13dd7ab136f16a62689f58a7abbd85f3f98da9735488b3b0be
+        size: 167189607
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
