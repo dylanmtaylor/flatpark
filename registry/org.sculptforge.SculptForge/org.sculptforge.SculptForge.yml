@@ -45,16 +45,16 @@ modules:
         filename: sculptforge.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/islandmed/SculptForge/releases/download/v0.15.8/SculptForge-0.15.8-linux-x86_64.tar.gz
-        sha256: 25300d6dd8174468ceabf954a24b101a3fde6c24cf8d092c910409f1eea76a76
-        size: 77970940
+        url: https://github.com/islandmed/SculptForge/releases/download/v0.16.20/SculptForge-0.16.20-linux-x86_64.tar.gz
+        sha256: 18974300a353ac9a4733a574420ff8f0ed674451cc92af7be8a8658df66a3552
+        size: 87617101
       - type: extra-data
         filename: sculptforge.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/islandmed/SculptForge/releases/download/v0.15.8/SculptForge-0.15.8-linux-arm64.tar.gz
-        sha256: e9caf6df673cde994cf240b7dad6158f657205f65f4122099850382aa18612b6
-        size: 72237915
+        url: https://github.com/islandmed/SculptForge/releases/download/v0.16.20/SculptForge-0.16.20-linux-arm64.tar.gz
+        sha256: e07f9abafa7da7e09d77f862ff7162d993d2cf10f256fb3a2310a08e0d1f0d20
+        size: 81583808
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

@@ -51,9 +51,9 @@ modules:
         filename: app.deb
         only-arches:
           - x86_64
-        url: https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.deb
-        sha256: 360fee8e12d3434d199e773fa3494d064695bbb6b66f3d10bec503017323ffd8
-        size: 41080148
+        url: https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-linux-amd64.deb
+        sha256: e4a6f40e77fd4d8653c98675012f2290602e8af73bde0f6e3750c62de740a999
+        size: 35560296
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

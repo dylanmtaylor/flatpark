@@ -62,16 +62,16 @@ modules:
         filename: kiro.deb
         only-arches:
           - x86_64
-        url: https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.6.42/deb/kiro-ide-1.6.42-stable-linux-x64.deb
-        sha256: e1a0864901e87ba497c8a5441553a9d1d7cd3778ecacac80e967e7316f7dea61
-        size: 346540852
+        url: https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.7.61/deb/kiro-ide-1.7.61-stable-linux-x64.deb
+        sha256: d227599c032a16c911ac6f4a8a159e63c602a4bc75e57d9aa7f463759c10042b
+        size: 214974052
       - type: extra-data
         filename: kiro.deb
         only-arches:
           - aarch64
-        url: https://prod.download.desktop.kiro.dev/releases/stable/linux-arm64/signed/1.6.42/deb/kiro-ide-1.6.42-stable-linux-arm64.deb
-        sha256: 4119e1fdc9980cff212b96752dc5a64c84f4a578253036f0113eee2dc1030839
-        size: 339286932
+        url: https://prod.download.desktop.kiro.dev/releases/stable/linux-arm64/signed/1.7.61/deb/kiro-ide-1.7.61-stable-linux-arm64.deb
+        sha256: fb6e6744f0724834ee2abe23c8802a5755708dc0a692b6eb2c8b17d23bef6cfc
+        size: 206366804
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

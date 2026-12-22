@@ -65,9 +65,9 @@ modules:
         filename: cumora-amd64.deb
         only-arches:
           - x86_64
-        url: https://github.com/yetone/cumora-releases/releases/download/v0.18.10/cumora_0.18.10_amd64.deb
-        sha256: 6e375cb9b88d716cf3eece9df1dd6b19c919ba94d92d23c2c7c5b17868637389
-        size: 132570678
+        url: https://github.com/yetone/cumora-releases/releases/download/v0.21.0/cumora_0.21.0_amd64.deb
+        sha256: 70753ae92598fcbe919bf5155b2084b79f1c22f51406cc2b6334bb78a5eb3a66
+        size: 135677080
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
