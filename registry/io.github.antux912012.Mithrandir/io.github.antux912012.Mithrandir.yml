@@ -38,9 +38,9 @@ modules:
         filename: mithrandir.deb
         only-arches:
           - x86_64
-        url: https://github.com/Antux912012/mithrandir/releases/download/v1.4.3/mithrandir_1.4.3_amd64.deb
-        sha256: 957b23a6cc4d6acd636afc77211b9469f514f64c106df4e2cec7ed5e6619b280
-        size: 3039824
+        url: https://github.com/Antux912012/mithrandir/releases/download/v1.7.1/mithrandir_1.7.1_amd64.deb
+        sha256: cc93976ad21077204a055c8044bb3de83544cafdf099c52b11d6a14d20f1f634
+        size: 3176912
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

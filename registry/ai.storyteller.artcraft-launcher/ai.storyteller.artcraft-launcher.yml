@@ -45,16 +45,16 @@ modules:
         filename: artcraft-launcher.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/storytold/craft-launcher/releases/download/v0.20.7/artcraft-launcher-0.20.7-linux-x86_64.tar.gz
-        sha256: fd93a1ade2b939fab2a7539b5ec8174fc46c8f70490c0a593c4d37bdbd3ca9a6
-        size: 25181067
+        url: https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-linux-x86_64.tar.gz
+        sha256: a813c5a6c52d633e453827fe396e78d1185bc70613450de47761988cc836b527
+        size: 24797672
       - type: extra-data
         filename: artcraft-launcher.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/storytold/craft-launcher/releases/download/v0.20.7/artcraft-launcher-0.20.7-linux-aarch64.tar.gz
-        sha256: f56f25ffe8eae4bdb96bb6cf2ff8a762dfae829df903e52a16c95cf0ee6164e6
-        size: 23795172
+        url: https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-linux-aarch64.tar.gz
+        sha256: 5020384a9c5ee83dcc56e907e58b82333589f571bf15ab22ef253a8a6b4d69d5
+        size: 23486091
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

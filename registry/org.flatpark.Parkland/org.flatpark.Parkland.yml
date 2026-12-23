@@ -58,16 +58,16 @@ modules:
         filename: org.flatpark.Parkland
         only-arches:
           - x86_64
-        url: https://github.com/flatpark/parkland/releases/download/v0.7.0/org.flatpark.Parkland-x86_64
-        sha256: f300533e9cfd618128a5fbafece005a53e9c0e35b2dbc4d86da76c660e31b8bd
-        size: 11764024
+        url: https://github.com/flatpark/parkland/releases/download/v1.0.0/org.flatpark.Parkland-x86_64
+        sha256: 22d0fde624418fd5d87511904f34ea2fb92ddb0654323046c82b1fc68d466cb8
+        size: 14640408
       - type: extra-data
         filename: org.flatpark.Parkland
         only-arches:
           - aarch64
-        url: https://github.com/flatpark/parkland/releases/download/v0.7.0/org.flatpark.Parkland-aarch64
-        sha256: 8a06947c8d56a5d02b70c1e93c21fefd3e951aaa9b598d2d9a959646ed873fae
-        size: 10895800
+        url: https://github.com/flatpark/parkland/releases/download/v1.0.0/org.flatpark.Parkland-aarch64
+        sha256: 035be4a7fb1650b7d209d241d423072e77a657f67d88b67454ee2c60c0bc744c
+        size: 13518200
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

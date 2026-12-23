@@ -107,16 +107,16 @@ modules:
         filename: nyaterm.deb
         only-arches:
           - x86_64
-        url: https://github.com/nyakang/nyaterm/releases/download/v2.1.0/NyaTerm_2.1.0_linux_x64.deb
-        sha256: 1e17770db1e92917c5dc4fe6e88fc1baa80b29ea38e61f41988772b6146abdf5
-        size: 57965622
+        url: https://github.com/nyakang/nyaterm/releases/download/v2.1.8/NyaTerm_2.1.8_linux_x64.deb
+        sha256: 83ea57b2d0378bde76255c220690a5e71a8bd4b9c633a4b50723fa02aae866f1
+        size: 61563200
       - type: extra-data
         filename: nyaterm.deb
         only-arches:
           - aarch64
-        url: https://github.com/nyakang/nyaterm/releases/download/v2.1.0/NyaTerm_2.1.0_linux_arm64.deb
-        sha256: ab6f330f2d15af4dba52597603522fdff020c978186251d1d9484daa2237bc9b
-        size: 56228934
+        url: https://github.com/nyakang/nyaterm/releases/download/v2.1.8/NyaTerm_2.1.8_linux_arm64.deb
+        sha256: ac7bf1c99aa7f96200c4bc3c26ab8f5024f17884fa6eafa562e1c56f17187ccf
+        size: 59987218
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

@@ -32,9 +32,9 @@ modules:
         filename: koboldcpp.bin
         only-arches:
           - x86_64
-        url: https://github.com/LostRuins/koboldcpp/releases/download/v1.126.1/koboldcpp-linux-x64
-        sha256: f41400bfdc972e239af328bd1e88b3aa401b28b54d494a0b55face015ec420d5
-        size: 675387280
+        url: https://github.com/LostRuins/koboldcpp/releases/download/v1.127.1/koboldcpp-linux-x64
+        sha256: 807e11312c58221bdd318ae90edf78476c791f0e95d7703759bae403adf0bf08
+        size: 702121640
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

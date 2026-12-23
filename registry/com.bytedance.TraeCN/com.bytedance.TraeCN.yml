@@ -62,16 +62,16 @@ modules:
         filename: trae-cn.deb
         only-arches:
           - x86_64
-        url: https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.110868/linux/TRAE_CN-linux-x64.deb
-        sha256: bec5bd6c42adf3c63ec9036b48761bee837494e241434276628cb0cc1f31af3e
-        size: 456046080
+        url: https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.122315/linux/TRAE_CN-linux-x64.deb
+        sha256: 78ecc457f42aeac316ebf53f56ee9ce152286c21efb2e913c38153f44a1624d2
+        size: 418346848
       - type: extra-data
         filename: trae-cn.deb
         only-arches:
           - aarch64
-        url: https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.110868/linux/TRAE_CN-linux-arm64.deb
-        sha256: 39ab5354a4911f9386a9bae239f071aa90899e77f1ef2dd7dcf0bdd620962a4a
-        size: 428346188
+        url: https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.122315/linux/TRAE_CN-linux-arm64.deb
+        sha256: baec983278bf409ea9b20cfc3ea0c0ae34ee131fffff2de1d7383fd380b3f588
+        size: 389129428
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
