@@ -34,9 +34,9 @@ modules:
         filename: app.deb
         only-arches:
           - x86_64
-        url: https://github.com/keptaduona/wickline/releases/download/v0.1.22/Wickline-Linux-0.1.22.deb
-        sha256: ca02d0cf5179ae4dc9f58fc98507ac5b5898072f158a2222852d12043d9465c2
-        size: 102739584
+        url: https://github.com/keptaduona/wickline/releases/download/v0.1.29/Wickline-Linux-0.1.29.deb
+        sha256: f6b5bdfa5ef4eaab8ea2c6071612a02649d7cfe09c6959d41cee85bcae6744e3
+        size: 102790760
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

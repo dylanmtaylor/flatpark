@@ -88,6 +88,16 @@
     <control>touch</control>
   </supports>
   <releases>
+    <release version="51.1.868.gc00c21e5c" date="2026-12-18">
+      <url type="details">https://gitlab.gnome.org/user_c1a5830a/gnome-software-next/-/compare/add9dcc60...c00c21e5c</url>
+      <description>
+        <p>Changes since the last build:</p>
+        <ul>
+          <li>utils: Ask polkit about our bus name when running in a sandbox</li>
+          <li>Stop calling the fork experimental</li>
+        </ul>
+      </description>
+    </release>
     <release version="51.1.863.gadd9dcc60" date="2026-11-27">
       <url type="details">https://gitlab.gnome.org/user_c1a5830a/gnome-software-next/-/compare/fd09165e4...add9dcc60</url>
       <description>

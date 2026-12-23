@@ -72,9 +72,9 @@ modules:
         filename: app.AppImage
         only-arches:
           - x86_64
-        url: https://github.com/scumble-app/scumble/releases/download/v0.1.61/scumble-0.1.61.AppImage
-        sha256: 623dbce83f0d0560a502b8259902b42cdac02ec1f88b15bcdcb316e71b84f5f5
-        size: 159882161
+        url: https://github.com/scumble-app/scumble/releases/download/v0.1.65/scumble-0.1.65.AppImage
+        sha256: 6cee25cac03e0409f63e02317a066eee896fc38a8aff9b396e4bf337e7682b04
+        size: 159951750
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
