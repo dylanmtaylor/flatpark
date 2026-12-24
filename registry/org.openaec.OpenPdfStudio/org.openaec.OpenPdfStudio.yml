@@ -43,9 +43,9 @@ modules:
         filename: open-pdf-studio.deb
         only-arches:
           - x86_64
-        url: https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/download/v2026.49.2/Open.PDF.Studio_2026.49.2_amd64.deb
-        sha256: 984d80b5d8b12684e323e680dfa8d459908926648fbb98476ac23dc4ecf15b45
-        size: 57137084
+        url: https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/download/v2026.52.6/Open.PDF.Studio_2026.52.6_amd64.deb
+        sha256: 796b1a6620a04897ee9dd77ba774ca114d4a4d50685f930957144248565ca4bb
+        size: 57913324
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
