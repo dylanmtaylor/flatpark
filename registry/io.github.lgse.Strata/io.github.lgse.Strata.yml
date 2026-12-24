@@ -87,16 +87,16 @@ modules:
         filename: strata.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/lgse/strata/releases/download/v1.2.2/strata-1.2.2-x86_64-unknown-linux-gnu.tar.gz
-        sha256: 3a9559292fc5cd1e0038c57eee652691edfba3509bdac5ea55424d91bbf9adf4
-        size: 22534407
+        url: https://github.com/lgse/strata/releases/download/v1.5.1/strata-1.5.1-x86_64-unknown-linux-gnu.tar.gz
+        sha256: 78fba5741ebc6c304f518986c7f6011b37bd57081fe8da03089bfd21c6333b01
+        size: 51004533
       - type: extra-data
         filename: strata.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/lgse/strata/releases/download/v1.2.2/strata-1.2.2-aarch64-unknown-linux-gnu.tar.gz
-        sha256: 8dc0bf3f4e62e1c7d894bbb7dda15006019253844342f9c5dea33638b308560d
-        size: 21281401
+        url: https://github.com/lgse/strata/releases/download/v1.5.1/strata-1.5.1-aarch64-unknown-linux-gnu.tar.gz
+        sha256: bf3ac3b63422fc90c7d81118802a69b24b73351ecaca925e9425128da962f1ab
+        size: 47381458
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
