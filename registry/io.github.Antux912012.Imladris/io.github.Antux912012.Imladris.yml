@@ -42,9 +42,9 @@ modules:
         filename: imladris-flatpak.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/Antux912012/imladris/releases/download/v0.46.3/io.github.Antux912012.Imladris-flatpak-x86_64.tar.gz
-        sha256: 8b21ccb6377385c2b0549148fe4cc543e20262d2b1dbec028d158fcb4e07a20e
-        size: 2933178
+        url: https://github.com/Antux912012/imladris/releases/download/v0.49.8/io.github.Antux912012.Imladris-flatpak-x86_64.tar.gz
+        sha256: 0719b9c5bdccd2e8479dad7ad93351e98bc39aa14ffdebe14f084afb59abfac4
+        size: 15592343
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
