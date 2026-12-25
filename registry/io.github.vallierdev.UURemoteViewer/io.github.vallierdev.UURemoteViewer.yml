@@ -85,9 +85,9 @@ modules:
         filename: uu-remote-linux.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/VallierDev/uu-remote-linux/releases/download/v0.2.76/uu-remote-linux-v0.2.76-x86_64-linux.tar.gz
-        sha256: 3c576af95c9cb17d188eea589b4378c4765a71bc15a7cfd9a2285939c400468c
-        size: 16599706
+        url: https://github.com/VallierDev/uu-remote-linux/releases/download/v0.2.88/uu-remote-linux-v0.2.88-x86_64-linux.tar.gz
+        sha256: c075a039a0cebb2212e9fbf4243f10519f9db4abaf7fb145b2890f1916ba0d14
+        size: 16799862
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

@@ -39,9 +39,9 @@ modules:
         filename: letters.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/tuna-os/gtk-office-suite/releases/download/v2.1.124/letters-x86_64.tar.gz
-        sha256: d8b104d8d9b25aabeba60b69500eaf49265dd312c5db364aa9745fcd4051eb06
-        size: 64754565
+        url: https://github.com/tuna-os/gtk-office-suite/releases/download/v2.1.144/letters-x86_64.tar.gz
+        sha256: 650f62e83fb2b21c2a6b6ed04eb240adc1ea44ff74ba6bfad5cc83587a717a0d
+        size: 64952753
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

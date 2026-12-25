@@ -45,9 +45,9 @@ modules:
         filename: prism.deb
         only-arches:
           - x86_64
-        url: https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.1/Prism_1.3.1_amd64.deb
-        sha256: 6868178db92092928f6461028f532cbe48c659f771be31dda5ab9618474e065b
-        size: 20674564
+        url: https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.4/Prism_1.4.4_amd64.deb
+        sha256: 31589b9c5cfb40ff5018dada842769b7fa38751a9c4606277cc040b1578b587b
+        size: 22925488
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

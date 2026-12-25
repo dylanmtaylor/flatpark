@@ -45,9 +45,9 @@ modules:
         filename: sele.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/Chipi-Chapa-Corp/sele/releases/download/v4.4.0/sele-linux-x64.tar.gz
-        sha256: b950af87ff96ee5f8302bf4a5701daabea7a6aad1b15cb73112f46d35e15048d
-        size: 268964688
+        url: https://github.com/Chipi-Chapa-Corp/sele/releases/download/v4.15.1/sele-linux-x64.tar.gz
+        sha256: 3faaf5abacd390b8d4ba1f03bff797c2defab61c975e11cc08a8306eee0e1007
+        size: 287078523
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

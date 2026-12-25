@@ -75,9 +75,9 @@ modules:
         filename: couchtunes.AppImage
         only-arches:
           - x86_64
-        url: https://github.com/CaptechOmar/Couchtunes/releases/download/v2.16.7/Couchtunes-2.16.7-linux-x86_64.AppImage
-        sha256: 52b279aa555ace86291899a247b201e8cdfc3351b76590c687587816f8dbb53b
-        size: 116812280
+        url: https://github.com/CaptechOmar/Couchtunes/releases/download/v2.16.11/Couchtunes-2.16.11-linux-x86_64.AppImage
+        sha256: ec6818979227566bc50a794e2291ee2b41df5e2b19f3ae3e92dea307ab1afddc
+        size: 116816376
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
