@@ -41,16 +41,16 @@ modules:
         filename: app.deb
         only-arches:
           - x86_64
-        url: https://github.com/wealthfolio/wealthfolio/releases/download/v3.13.1/Wealthfolio_3.13.1_amd64.deb
-        sha256: a788724c67ee97375f39ce35bced7ef91aa5883c9d607806af9d2445757a7858
-        size: 71102646
+        url: https://github.com/wealthfolio/wealthfolio/releases/download/v3.14.1/Wealthfolio_3.14.1_amd64.deb
+        sha256: 0e147c1f97032533fb19945d03b5e45760142cf3a7fd0ac9abd5c1ad5124ee06
+        size: 74329612
       - type: extra-data
         filename: app.deb
         only-arches:
           - aarch64
-        url: https://github.com/wealthfolio/wealthfolio/releases/download/v3.13.1/Wealthfolio_3.13.1_arm64.deb
-        sha256: bc41e3b1bbab018e051756b0d649378cecfc6cd2277f80c4f162e06be810c866
-        size: 72880756
+        url: https://github.com/wealthfolio/wealthfolio/releases/download/v3.14.1/Wealthfolio_3.14.1_arm64.deb
+        sha256: 30630ac6f0bcf18018ecd87c6bc13d0bf4e5dd827f35ef892c967d2388d0d120
+        size: 76141474
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

@@ -112,9 +112,9 @@ modules:
         filename: ely-office.deb
         only-arches:
           - x86_64
-        url: https://github.com/ELY-Open-Source/ElyOffice/releases/download/v0.1.18/ely-office_0.1.18-1_amd64.deb
-        sha256: e237284acc4b24260f46e85d2a41f0f40f1969bb72b1b43d12e4c19441fe76aa
-        size: 417323882
+        url: https://github.com/ELY-Open-Source/ElyOffice/releases/download/v0.1.22/ely-office_0.1.22-1_amd64.deb
+        sha256: 112154816160863af187bf480d626e2417f68a5a8de4ad1a30e848a01427cdd6
+        size: 423326430
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
