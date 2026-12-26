@@ -41,16 +41,16 @@ modules:
         filename: t3code.deb
         only-arches:
           - x86_64
-        url: https://github.com/pingdotgg/t3code/releases/download/v0.1.14/T3-Code-0.1.14-amd64.deb
-        sha256: 36bb7ef8ebfc46c6fb660dd732a93923302b1c1bc7378d78c141bc0a3bba3b03
-        size: 211815164
+        url: https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-0.1.18-amd64.deb
+        sha256: 177b6ca73a4383200121d9f120a6d1120274c203c673d6f61b0d7e38d6a2c0c5
+        size: 225077396
       - type: extra-data
         filename: t3code.deb
         only-arches:
           - aarch64
-        url: https://github.com/pingdotgg/t3code/releases/download/v0.1.14/T3-Code-0.1.14-arm64.deb
-        sha256: 491e9c95c2fc222f7e4f66a8100609326aa3fafa40c300744d3beebfc6546105
-        size: 200086848
+        url: https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-0.1.18-arm64.deb
+        sha256: 7aae330df9c76f5cd32a2cbc1acc56a996d16cf713ca82d5419f085116fc2b1a
+        size: 208766236
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

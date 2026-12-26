@@ -91,16 +91,16 @@ modules:
         filename: meatshell.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/yituorou/meatshell/releases/download/v0.8.6/meatshell-v0.8.6-linux-x86_64.tar.gz
-        sha256: 1a09fab06fcfaac2204f39c28f2df0bc3c0613d91edd77f5dd8b0add091fda41
-        size: 29153503
+        url: https://github.com/yituorou/meatshell/releases/download/v0.8.9/meatshell-v0.8.9-linux-x86_64.tar.gz
+        sha256: d1fc082396356c6c34484bc098557a22e704cdb42f57546decb932a459a4844d
+        size: 31037348
       - type: extra-data
         filename: meatshell.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/yituorou/meatshell/releases/download/v0.8.6/meatshell-v0.8.6-linux-aarch64.tar.gz
-        sha256: b111dbbc53e1b5a59e76afe2e6943cbf3dd7990ba16922d7ae641a3f7129c5d7
-        size: 27951485
+        url: https://github.com/yituorou/meatshell/releases/download/v0.8.9/meatshell-v0.8.9-linux-aarch64.tar.gz
+        sha256: ca8b76101b6dad4436def3c37e277d2f02d6ac92cc8e2bb49a5483aceb42a0a0
+        size: 29871972
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

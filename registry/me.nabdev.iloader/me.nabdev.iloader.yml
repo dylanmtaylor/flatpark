@@ -37,16 +37,16 @@ modules:
         filename: iloader.deb
         only-arches:
           - x86_64
-        url: https://github.com/nab138/iloader/releases/download/v2.4.3/iloader-linux-amd64.deb
-        sha256: a743fc8d2a18bac0ed2563578f15ae64350db763d919e638958d949e9a0f434c
-        size: 11355324
+        url: https://github.com/nab138/iloader/releases/download/v2.4.6/iloader-linux-amd64.deb
+        sha256: d03ab77eea33703ae878066675370091339adc4a8ea5449bb0a1e0b43f493156
+        size: 12613060
       - type: extra-data
         filename: iloader.deb
         only-arches:
           - aarch64
-        url: https://github.com/nab138/iloader/releases/download/v2.4.3/iloader-linux-arm64.deb
-        sha256: b107a6852d7576a0d4363ec06d2f3cf1daa603ea953d2fd721c655f6b063981c
-        size: 11538712
+        url: https://github.com/nab138/iloader/releases/download/v2.4.6/iloader-linux-arm64.deb
+        sha256: 5cdeca77436b1abbb2f68ebd82c94d90a36a84ea332a2e3003408bc152541e8c
+        size: 12921650
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

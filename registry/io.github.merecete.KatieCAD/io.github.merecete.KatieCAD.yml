@@ -43,9 +43,9 @@ modules:
         filename: katiecad.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/Merecete/KatieCAD/releases/download/v1.2.3/KatieCAD-Linux-x86_64_v1.2.3.tar.xz
-        sha256: fd3d8a5c8939983cb5a291401e55c93c3b3b488fc7a13739456cd38cee73199e
-        size: 73035172
+        url: https://github.com/Merecete/KatieCAD/releases/download/v1.2.5/KatieCAD-Linux-x86_64_v1.2.5.tar.xz
+        sha256: deb37a8967d007c4cf680fca541eb75af1ad60724de91395d98075594f4d87d7
+        size: 73429616
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
