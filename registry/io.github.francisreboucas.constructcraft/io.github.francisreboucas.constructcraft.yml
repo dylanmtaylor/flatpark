@@ -40,16 +40,16 @@ modules:
         filename: constructcraft.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/francisreboucas/constructcraft/releases/download/v0.16.0/constructcraft-v0.16.0-x86_64-unknown-linux-gnu.tar.gz
-        sha256: 768bd0c1d6275572c1af5c33eddcb994db42312cb171e856805103e19b28ef62
-        size: 55525363
+        url: https://github.com/francisreboucas/constructcraft/releases/download/v0.18.0/constructcraft-v0.18.0-x86_64-unknown-linux-gnu.tar.gz
+        sha256: 7a936022fe03acc6c68a3af2e9dc9e987ff5b6967555b5132cb6ddbdcb060e6e
+        size: 86612667
       - type: extra-data
         filename: constructcraft.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/francisreboucas/constructcraft/releases/download/v0.16.0/constructcraft-v0.16.0-aarch64-unknown-linux-gnu.tar.gz
-        sha256: cce2305d4e17f3d6b94a2abc57b9bc5f38ab1ad0fac48e63c39e253d69e4bb75
-        size: 51920627
+        url: https://github.com/francisreboucas/constructcraft/releases/download/v0.18.0/constructcraft-v0.18.0-aarch64-unknown-linux-gnu.tar.gz
+        sha256: 3818de8fe3505d081d434366af946a2b81696128edcb777829926112ffe4808b
+        size: 81510223
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
