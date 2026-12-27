@@ -91,6 +91,9 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="0.28.2" date="2026-12-17">
+      <description></description>
+    </release>
     <release version="0.26.3" date="2026-12-05">
       <description></description>
     </release>

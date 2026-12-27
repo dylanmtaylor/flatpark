@@ -52,16 +52,16 @@ modules:
         filename: electerm.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-x64.tar.gz
-        sha256: 24be824f11bce2aa0a1826561e095dfadc9f9fabdbc58a5bd18a2efcc3d7cd1e
-        size: 125037071
+        url: https://github.com/electerm/electerm/releases/download/v6.8.6/electerm-6.8.6-linux-x64.tar.gz
+        sha256: bae8876bec19d2745043df5d433fa6e26844383f7314fb65e806bdf43e641876
+        size: 123438446
       - type: extra-data
         filename: electerm.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-arm64.tar.gz
-        sha256: 67684a4633c245866d720a9def4413a8295664a79e3c8a8ec5508428d1a7a48c
-        size: 91495023
+        url: https://github.com/electerm/electerm/releases/download/v6.8.6/electerm-6.8.6-linux-arm64.tar.gz
+        sha256: 1023c7d8ceb60f59616c0635186a246412153a4defe015a22c0335c3b66dbd0a
+        size: 92534078
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

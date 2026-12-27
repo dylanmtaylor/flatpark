@@ -117,9 +117,9 @@ modules:
         filename: cellar-x86_64
         only-arches:
           - x86_64
-        url: https://github.com/jing2uo/cellar/releases/download/v0.8.1/cellar-x86_64
-        sha256: f5d5fd49d8f3dcaae4affbc469a0b04c35c5974cf7810161d0a470322ad8235f
-        size: 15594840
+        url: https://github.com/jing2uo/cellar/releases/download/v1.4.0/cellar-x86_64
+        sha256: 76591a0976584e23a947b92affd6f7f9424d0987e9421bb104be8099e6cea4e2
+        size: 18546136
       # END MANAGED EXTRA-DATA
       # BEGIN MANAGED DEBIAN trixie main
       - type: extra-data
