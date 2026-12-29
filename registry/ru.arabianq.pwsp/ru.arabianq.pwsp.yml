@@ -62,16 +62,16 @@ modules:
         filename: pwsp.zip
         only-arches:
           - x86_64
-        url: https://github.com/arabianq/pipewire-soundpad/releases/download/v1.18.0/pwsp-v1.18.0-linux-x64.zip
-        sha256: 29419960d9d7c8f16aafd44edbec6c5aecd41141b96263d662b538de00680c00
-        size: 5761015
+        url: https://github.com/arabianq/pipewire-soundpad/releases/download/v1.19.0/pwsp-v1.19.0-linux-x64.zip
+        sha256: e0e089c246313c809cca91826307d36f3c42390485efbf9339e196bbeedd438d
+        size: 5550557
       - type: extra-data
         filename: pwsp.zip
         only-arches:
           - aarch64
-        url: https://github.com/arabianq/pipewire-soundpad/releases/download/v1.18.0/pwsp-v1.18.0-linux-arm64.zip
-        sha256: f0fb86168e70c90783afc84deff45fe5555a57745fc54809e039bf419a4dc995
-        size: 5223338
+        url: https://github.com/arabianq/pipewire-soundpad/releases/download/v1.19.0/pwsp-v1.19.0-linux-arm64.zip
+        sha256: 95d5c24c855a7171c6a769aa349d3695195d7cf44106f41e2cecf2dc2baa1cf5
+        size: 5264200
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

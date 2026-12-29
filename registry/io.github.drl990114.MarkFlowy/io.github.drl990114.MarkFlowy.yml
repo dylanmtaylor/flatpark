@@ -42,9 +42,9 @@ modules:
         filename: markflowy.deb
         only-arches:
           - x86_64
-        url: https://github.com/drl990114/MarkFlowy/releases/download/v1.4.2/MarkFlowy_v1.4.2_amd64.deb
-        sha256: c2cff676ba142496f42ce204736a088747326329255759a2da91fcf839d416c3
-        size: 34260920
+        url: https://github.com/drl990114/MarkFlowy/releases/download/v1.6.0/MarkFlowy_v1.6.0_amd64.deb
+        sha256: 8dcf78105658b69b21b32e0e3582415dc46fed0982cc6ba7428cc0da680a66fd
+        size: 35074580
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

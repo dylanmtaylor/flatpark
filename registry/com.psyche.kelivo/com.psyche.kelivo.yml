@@ -68,9 +68,9 @@ modules:
         filename: app.deb
         only-arches:
           - x86_64
-        url: https://github.com/Chevey339/kelivo/releases/download/v1.3.8/Kelivo_linux_1.3.8%2B91_amd64.deb
-        sha256: d902d585d9c22049680bcaf9b6100c6fa91922e0971777c72dcd2187b571d115
-        size: 34664114
+        url: https://github.com/Chevey339/kelivo/releases/download/v1.3.11/Kelivo_linux_1.3.11%2B96_amd64.deb
+        sha256: 37f31da1d97646a7ac7db173287e7b40792e76dbfc96456b83a7706a866b1e35
+        size: 36597012
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

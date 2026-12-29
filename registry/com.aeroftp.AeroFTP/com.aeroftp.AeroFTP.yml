@@ -76,9 +76,9 @@ modules:
         filename: aeroftp.deb
         only-arches:
           - x86_64
-        url: https://github.com/axpdev-lab/aeroftp/releases/download/v4.2.8/AeroFTP_4.2.8_amd64.deb
-        sha256: c9c11e26eeeb39d7c34be839f49e4a4967ca8ac4382932f3c143569b6b25a197
-        size: 96472308
+        url: https://github.com/axpdev-lab/aeroftp/releases/download/v4.3.0/AeroFTP_4.3.0_amd64.deb
+        sha256: c446ad22998313d1533c49e1fb66583bf479dc5e397c38c26d50bea61bed3df9
+        size: 103830274
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
