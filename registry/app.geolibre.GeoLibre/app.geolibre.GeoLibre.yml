@@ -33,9 +33,9 @@ modules:
         filename: geolibre.deb
         only-arches:
           - x86_64
-        url: https://github.com/opengeos/GeoLibre/releases/download/v3.13.0/GeoLibre.Desktop_3.13.0_amd64.deb
-        sha256: 093e6ca165ec064ee9d344ae4eab20ad5b039eefe483bbcb0e3793c9d50dcb7b
-        size: 51830954
+        url: https://github.com/opengeos/GeoLibre/releases/download/v3.16.0/GeoLibre.Desktop_3.16.0_amd64.deb
+        sha256: 1e0edb6d131a7805b21e89d185dcc6156768dcceb6c00f76550ade238116b1f5
+        size: 54116138
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

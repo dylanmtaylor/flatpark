@@ -44,9 +44,9 @@ modules:
         filename: audionaut.deb
         only-arches:
           - x86_64
-        url: https://github.com/kvoltmer/Audionaut/releases/download/v1.8.1/audionaut_1.8.1_amd64.deb
-        sha256: 9969d17e9fe4462af81451d4877ecdd18d6bf7690219998201af8487fbe61390
-        size: 7163216
+        url: https://github.com/kvoltmer/Audionaut/releases/download/v1.10.0/audionaut_1.10.0_amd64.deb
+        sha256: 07cd8528556db48bf7e9a55db23a6dd9d0c7cd7f4c3b202ab8ea4bfc949a3f4a
+        size: 7331882
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

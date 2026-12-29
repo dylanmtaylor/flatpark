@@ -49,9 +49,9 @@ modules:
         filename: localsr.AppImage
         only-arches:
           - x86_64
-        url: https://github.com/HerRei/local-upscale/releases/download/v0.6.4-beta/LocalSR-v0.6.4-beta-Linux-CPU-x86_64.AppImage
-        sha256: 39562e799cae046a3748c26e2f666bdb436530e850ed9572aa5aaa8d6a6564de
-        size: 571546104
+        url: https://github.com/HerRei/local-upscale/releases/download/v0.8.1-beta/LocalSR-v0.8.1-beta-Linux-CPU-x86_64.AppImage
+        sha256: 38434622db7265cce114f14e29d90ede343812839e2762b2ea1ea51825831c89
+        size: 584038904
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
