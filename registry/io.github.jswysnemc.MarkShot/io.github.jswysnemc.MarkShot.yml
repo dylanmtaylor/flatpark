@@ -73,16 +73,16 @@ modules:
         filename: mark-shot.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/jswysnemc/mark-shot/releases/download/v0.2.7/mark-shot-native-0.2.7-linux-x86_64.tar.gz
-        sha256: 62ef445dc6e8ecb07f6f4802c1e5604856051ee6969904f802ecac3dad387bac
-        size: 31406448
+        url: https://github.com/jswysnemc/mark-shot/releases/download/v0.2.11/mark-shot-native-0.2.11-linux-x86_64.tar.gz
+        sha256: d1a47ea07aa1152c7f0c1ba474c6eacdf8c0b6f54b8fbe84247c04b709cfd1e4
+        size: 31927376
       - type: extra-data
         filename: mark-shot.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/jswysnemc/mark-shot/releases/download/v0.2.7/mark-shot-native-0.2.7-linux-aarch64.tar.gz
-        sha256: 87643248f98f104a7875a7501f4deefbca24d822f11db76ce189b7dd00cb5d13
-        size: 30405190
+        url: https://github.com/jswysnemc/mark-shot/releases/download/v0.2.11/mark-shot-native-0.2.11-linux-aarch64.tar.gz
+        sha256: e31b7ae173e524f3ce59de309b376e0b77653fabe0727c487bdc47eda6282566
+        size: 30910893
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

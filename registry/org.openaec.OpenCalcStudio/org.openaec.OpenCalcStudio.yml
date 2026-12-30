@@ -57,9 +57,9 @@ modules:
         filename: open-calc-studio.deb
         only-arches:
           - x86_64
-        url: https://github.com/OpenAEC-Foundation/open-calc-studio/releases/download/v2026.48.0/Open.Calc.Studio_2026.48.0_amd64.deb
-        sha256: a2461781f185cc877ae8921eae497758f95aa33a2be32910accffa892ab54dba
-        size: 85742202
+        url: https://github.com/OpenAEC-Foundation/open-calc-studio/releases/download/v2026.53.0/Open.Calc.Studio_2026.53.0_amd64.deb
+        sha256: b18b6bec0b1503e0d0c86710c999382239f45b9a74dd800d056036f5c85e7259
+        size: 86584126
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

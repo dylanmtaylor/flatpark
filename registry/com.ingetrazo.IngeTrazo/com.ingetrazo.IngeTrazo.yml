@@ -61,9 +61,9 @@ modules:
         filename: ingetrazo.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/ingelibre/ingetrazo/releases/download/v0.6.4.2/IngeTrazo-0.6.4.2-linux-x86_64.tar.gz
-        sha256: c022fe741bb44f9e68638a512e22c33c38a2894161818eb1fce20e942b829628
-        size: 177352327
+        url: https://github.com/ingelibre/ingetrazo/releases/download/v0.6.6/IngeTrazo-0.6.6-linux-x86_64.tar.gz
+        sha256: 870e02c60fbee3349a37b228dacc6da12e7ac9eab4d23fae0de469be50a707a1
+        size: 185119543
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

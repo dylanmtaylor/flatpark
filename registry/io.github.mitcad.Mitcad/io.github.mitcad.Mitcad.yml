@@ -56,9 +56,9 @@ modules:
         filename: mitcad.AppImage
         only-arches:
           - x86_64
-        url: https://github.com/mitcad/Mitcad/releases/download/v0.83.0/Mitcad-0.83.0-x86_64.AppImage
-        sha256: 73400a9bf0a2b6df22509106a951b29ac279adf3b1fa42c5f58ef2855d3bbbad
-        size: 354499064
+        url: https://github.com/mitcad/Mitcad/releases/download/v0.98.0/Mitcad-0.98.0-x86_64.AppImage
+        sha256: e5a0b3a4d5f224e516067296ee748d3e03a8914354ad4008d0f67aa71b6d8834
+        size: 665688568
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
