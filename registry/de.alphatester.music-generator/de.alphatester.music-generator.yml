@@ -46,9 +46,9 @@ modules:
         filename: music-generator.AppImage
         only-arches:
           - x86_64
-        url: https://github.com/rabbitfiremediacreation/music-generator-desktop/releases/download/v0.3.0/Music-Generator-0.3.0-linux-x64.AppImage
-        sha256: 1bb146f19f09e53a116d526523be17a10809a3f8189efa6c1f190ca323b40177
-        size: 108325368
+        url: https://github.com/rabbitfiremediacreation/music-generator-desktop/releases/download/v0.5.2/Music-Generator-0.5.2-linux-x64.AppImage
+        sha256: 467c67e4fe4ee437c8e162f04a0655937e4ce4fe713f53e0b305db88a8ca7d11
+        size: 118610424
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
