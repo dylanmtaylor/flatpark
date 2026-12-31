@@ -42,16 +42,16 @@ modules:
         filename: rustgis.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/opengeos/RustGIS/releases/download/v0.10.0/RustGIS-0.10.0-linux-x86_64.tar.gz
-        sha256: d993540baa602a628590ab75b20650292c3bc56d8ba75dfe3547d2eda452b114
-        size: 109884027
+        url: https://github.com/opengeos/RustGIS/releases/download/v0.14.0/RustGIS-0.14.0-linux-x86_64.tar.gz
+        sha256: b0d52238f7094fa2a1f183443ae685fe5a154ac95f610ce5fa56272acd48550d
+        size: 141412563
       - type: extra-data
         filename: rustgis.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/opengeos/RustGIS/releases/download/v0.10.0/RustGIS-0.10.0-linux-aarch64.tar.gz
-        sha256: 6ed4a868c7c2443d27361b0a3258851469c81abb3ef98606c3b92ba90ff16f41
-        size: 108656202
+        url: https://github.com/opengeos/RustGIS/releases/download/v0.14.0/RustGIS-0.14.0-linux-aarch64.tar.gz
+        sha256: db0c9e59dd9d1f7d231e863bf4420776cbe49073c35c766f0e3dc569d65cb59d
+        size: 138180073
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
