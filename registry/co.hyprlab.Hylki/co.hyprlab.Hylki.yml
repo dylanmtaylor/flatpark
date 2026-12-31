@@ -134,16 +134,16 @@ modules:
         filename: hylki.deb
         only-arches:
           - x86_64
-        url: https://github.com/hyprlab/hylki/releases/download/v2.0.0/hylki_2.0.0-1_amd64.deb
-        sha256: 55e0279bfae3551fad64e2a7aaa63a11f75ba2bd3bde669f8a9daa14805bc6bc
-        size: 16264172
+        url: https://github.com/hyprlab/hylki/releases/download/v2.4.0/hylki_2.4.0-1_amd64.deb
+        sha256: a3891017cd23c949cec81c8ad50f53c2e9c432d1c6eff10d6ca0cf1f66fedd7a
+        size: 20057768
       - type: extra-data
         filename: hylki.deb
         only-arches:
           - aarch64
-        url: https://github.com/hyprlab/hylki/releases/download/v2.0.0/hylki_2.0.0-1_arm64.deb
-        sha256: 4c2133c32a54b3e45903f3b55eeefe73d6756dc024d8a7d04018f35ad247f969
-        size: 14939312
+        url: https://github.com/hyprlab/hylki/releases/download/v2.4.0/hylki_2.4.0-1_arm64.deb
+        sha256: 84cb853610151c5d43c745a5958dc453484806563926d0e24e7b2e045e7f859d
+        size: 18413868
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

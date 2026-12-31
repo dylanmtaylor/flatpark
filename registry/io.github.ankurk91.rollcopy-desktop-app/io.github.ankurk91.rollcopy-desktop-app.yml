@@ -45,9 +45,9 @@ modules:
         filename: rollcopy.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/ankurk91/rollcopy-desktop-app/releases/download/v0.10.0/rollcopy-0.10.0-x86_64.tar.gz
-        sha256: 0b73dbc4635fdf856f515f1fc678fd3ee323dd72c8b548181464eff46f4a7362
-        size: 122259763
+        url: https://github.com/ankurk91/rollcopy-desktop-app/releases/download/v0.13.0/rollcopy-0.13.0-x86_64.tar.gz
+        sha256: 4e74c901d110ebc2b6c5b4609afbd8e3f39959d455fc29332abd1146bb01d171
+        size: 123126505
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

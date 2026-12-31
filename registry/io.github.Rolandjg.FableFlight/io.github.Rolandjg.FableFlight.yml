@@ -45,16 +45,16 @@ modules:
         filename: fableflight.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/FableFlightTeam/FableFlight/releases/download/v1.2.0/fableflight-v1.2.0-linux-x86_64.tar.gz
-        sha256: c43f06957b288766fb84aed18d2440e4cd58fb05ef8cf9a89f0b8d8d25fa466d
-        size: 117493678
+        url: https://github.com/FableFlightTeam/FableFlight/releases/download/v1.3.0/fableflight-v1.3.0-linux-x86_64.tar.gz
+        sha256: 2988cdcdcc27182fc18d9085689c5eab3639ab817aaebc81f986cb984f69ba0a
+        size: 144386145
       - type: extra-data
         filename: fableflight.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/FableFlightTeam/FableFlight/releases/download/v1.2.0/fableflight-v1.2.0-linux-arm64.tar.gz
-        sha256: 2472dbfb5dc544e93fba174be0bab21167862d38c3e0d5c8c02c7a27c5a85e44
-        size: 116026657
+        url: https://github.com/FableFlightTeam/FableFlight/releases/download/v1.3.0/fableflight-v1.3.0-linux-arm64.tar.gz
+        sha256: 7eb527fbbfbd5b5a2947521fd7bb88b3dd77c0f6a01aa115cda65236a31b2930
+        size: 142519924
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

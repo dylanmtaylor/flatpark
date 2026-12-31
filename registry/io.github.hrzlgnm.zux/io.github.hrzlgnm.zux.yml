@@ -43,9 +43,9 @@ modules:
         filename: zux_linux_x64
         only-arches:
           - x86_64
-        url: https://github.com/hrzlgnm/zux/releases/download/v1.25.0/zux_linux_x64
-        sha256: 13aaf8afbdf510a2410367d6bdec5cfa71c5e7ae873cfd57dc9503cbdcd3f52f
-        size: 7427416
+        url: https://github.com/hrzlgnm/zux/releases/download/v1.26.0/zux_linux_x64
+        sha256: 84f73502e3b9bcf553d63ea4ad6e75ab2295685a5f93aa365eab95e809bff445
+        size: 7597040
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
