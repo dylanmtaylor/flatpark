@@ -35,16 +35,16 @@ modules:
         filename: tokenflow.deb
         only-arches:
           - x86_64
-        url: https://github.com/siddheshgunjal/TokenFlow/releases/download/v0.3.5/TokenFlow-0.3.5-linux-x86_64.deb
-        sha256: b1db7b08e3dc5b961579fb7243d4974c5e255c9e5d3b728c9c20fa2b2d125f7f
-        size: 12101388
+        url: https://github.com/siddheshgunjal/TokenFlow/releases/download/v0.5.2/TokenFlow-0.5.2-linux-x86_64.deb
+        sha256: dbcff94d788f8d6d8ee96d1f94784450f248d300f5485a45eeb82500bb000a48
+        size: 13799974
       - type: extra-data
         filename: tokenflow.deb
         only-arches:
           - aarch64
-        url: https://github.com/siddheshgunjal/TokenFlow/releases/download/v0.3.5/TokenFlow-0.3.5-linux-aarch64.deb
-        sha256: 0d9fcdf4c7fde01d643804c2d7e34d39305a8cf5aed1131db0e4d6ef1afbed85
-        size: 12414824
+        url: https://github.com/siddheshgunjal/TokenFlow/releases/download/v0.5.2/TokenFlow-0.5.2-linux-aarch64.deb
+        sha256: 7e95903e96133e25b2ecb75dd36235fee5b97558c6e218cc7d86e98ceea0ce73
+        size: 14299570
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

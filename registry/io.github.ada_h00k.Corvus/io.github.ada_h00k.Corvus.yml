@@ -32,9 +32,9 @@ modules:
         filename: corvus.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/ada-h00k/Corvus/releases/download/v1.8.8/corvus-linux-x86_64-flatpark.tar.gz
-        sha256: 65d05bc52a2bee7b248f24086c0419c511a7141330bd3846440d4f06a63d9059
-        size: 15771896
+        url: https://github.com/ada-h00k/Corvus/releases/download/v2.5.4/corvus-linux-x86_64-flatpark.tar.gz
+        sha256: f346bb8119392564b391329cb29292349abd214103d5707b1a2930964f0fdb3d
+        size: 52433628
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

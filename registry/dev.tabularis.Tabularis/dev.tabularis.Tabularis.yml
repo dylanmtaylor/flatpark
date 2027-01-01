@@ -35,9 +35,9 @@ modules:
         filename: tabularis.deb
         only-arches:
           - x86_64
-        url: https://github.com/TabularisDB/tabularis/releases/download/v0.35.0/tabularis_0.35.0_amd64.deb
-        sha256: 11e7e615ba41b9d0bae8aa33e34c3d1014cb35485387a1da4fa736bf41881db3
-        size: 31645316
+        url: https://github.com/TabularisDB/tabularis/releases/download/v0.39.0/tabularis_0.39.0_amd64.deb
+        sha256: 3399f6f25c0a32651616417ca7d7ed70eea87748dafa52fa354430a3f9ef8b62
+        size: 33718742
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

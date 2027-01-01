@@ -94,9 +94,9 @@ modules:
         filename: nectarlink.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/thtbee/nectarlink/releases/download/v0.1.6/Nectarlink-0.1.6-linux-x86_64.tar.gz
-        sha256: 8a77f7c0ac0e50f297c041aa49fb172c13c993d2231f0a1ec6cf197d3d366b9c
-        size: 78037304
+        url: https://github.com/thtbee/nectarlink/releases/download/v0.1.8/Nectarlink-0.1.8-linux-x86_64.tar.gz
+        sha256: e8f4d2bfb8f2831a98572139f28bb52c29b141e92b00bfe1658e5ba3c3962545
+        size: 81712963
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
