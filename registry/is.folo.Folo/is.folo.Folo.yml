@@ -58,9 +58,9 @@ modules:
         filename: folo.deb
         only-arches:
           - x86_64
-        url: https://github.com/RSSNext/Folo/releases/download/desktop/v1.18.0/Folo-1.18.0-linux-x64.deb
-        sha256: ff3171d851768a3799b856824d18ece1f214c6f389939f13ef2ecb89e01a684b
-        size: 113147272
+        url: https://github.com/RSSNext/Folo/releases/download/desktop/v1.20.0/Folo-1.20.0-linux-x64.deb
+        sha256: 33fbd742281c644c60bcc378eb1b417b9fcd11dd5c1ad04636686f9f59b089cb
+        size: 106745620
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

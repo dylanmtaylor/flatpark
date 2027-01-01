@@ -35,9 +35,9 @@ modules:
         filename: llama.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-vulkan-x64.tar.gz
-        sha256: 0c594d3959fc30b3bec61f7a6a488552bc78d97f3793ebd9e96400a4c168381a
-        size: 36505403
+        url: https://github.com/ggml-org/llama.cpp/releases/download/b13865/llama-b13865-bin-ubuntu-vulkan-x64.tar.gz
+        sha256: f7a269cdb5ebce4780ca1aa2476ed32c47b20f2d360201d2f47cdd076cc4e19f
+        size: 33135057
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

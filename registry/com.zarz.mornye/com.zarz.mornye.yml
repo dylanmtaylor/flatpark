@@ -77,9 +77,9 @@ modules:
         filename: mornye.deb
         only-arches:
           - x86_64
-        url: https://github.com/mornyeapp/Mornye-Desktop/releases/download/v5.5.1/Mornye-v5.5.1-linux-amd64.deb
-        sha256: 07bff3758bcb20bd91c1f19b67bbfea11fe874f4462d7d41d174d5ced7c50578
-        size: 71087832
+        url: https://github.com/mornyeapp/Mornye-Desktop/releases/download/v5.6.7/Mornye-v5.6.7-linux-amd64.deb
+        sha256: fbd3174420f764e1bcb95dce552d411ea198937740d7ae0f0e161413802f762b
+        size: 78258120
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

@@ -48,9 +48,9 @@ modules:
         filename: mdsilo.deb
         only-arches:
           - x86_64
-        url: https://github.com/mdSilo/mdSilo-app/releases/download/mdsilo-v0.8.2/mdsilo_0.8.2_amd64.deb
-        sha256: 597dcfb0cbe0292b7bf66e516913fd5ae1ab4a4858e469ea7176f49671454011
-        size: 34092264
+        url: https://github.com/mdSilo/mdSilo-app/releases/download/mdsilo-v0.8.5/mdsilo_0.8.5_amd64.deb
+        sha256: 596d31c41c62b59752a346c91d60d508fd91728d6189e497289bea77fc693902
+        size: 38658334
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

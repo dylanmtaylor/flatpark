@@ -88,6 +88,9 @@
     <binary>leaf</binary>
   </provides>
   <releases>
+    <release version="0.1.0-beta.4" date="2027-01-01">
+      <description></description>
+    </release>
     <release version="0.1.0-alpha.45" date="2026-11-11">
       <description></description>
     </release>
