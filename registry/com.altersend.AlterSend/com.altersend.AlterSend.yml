@@ -80,9 +80,9 @@ modules:
         filename: altersend.AppImage
         only-arches:
           - x86_64
-        url: https://github.com/denislupookov/altersend/releases/download/v2.1.0/AlterSend-x86_64.AppImage
-        sha256: 697863b20b41c270519a59bb09947b5ce6ae0a0b9d583681206cc9a755956d8a
-        size: 198522133
+        url: https://github.com/denislupookov/altersend/releases/download/v2.2.0/AlterSend-x86_64.AppImage
+        sha256: 5aa08f8dff5ae872e89de91fdd6e71b7ee75bb3b3835368b5262eaa3dfd50d21
+        size: 198821581
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

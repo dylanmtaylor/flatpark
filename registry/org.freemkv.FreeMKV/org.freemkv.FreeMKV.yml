@@ -38,16 +38,16 @@ modules:
         filename: freemkv.deb
         only-arches:
           - x86_64
-        url: https://github.com/freemkv/freemkv/releases/download/v1.8.11/freemkv-amd64.deb
-        sha256: 65397e8d9b08ac0a410337c3e2e84313c52f5bfbbc47b31f08807054726e8f80
-        size: 5310448
+        url: https://github.com/freemkv/freemkv/releases/download/v1.8.15/freemkv-amd64.deb
+        sha256: 6d1744e67dd8143d27f52462e2b3a7fbf540844392ff96cada54ed3d1de4ea33
+        size: 5602488
       - type: extra-data
         filename: freemkv.deb
         only-arches:
           - aarch64
-        url: https://github.com/freemkv/freemkv/releases/download/v1.8.11/freemkv-arm64.deb
-        sha256: 4ab4a9b4ccfcd2dd16c93c1c3a38993f3461613a6e28f2b3ad43c287e8798245
-        size: 5207608
+        url: https://github.com/freemkv/freemkv/releases/download/v1.8.15/freemkv-arm64.deb
+        sha256: 4b090bf57e40420508373290f018d97475c7dc87b94a4b3c2467c98a65206295
+        size: 5431610
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

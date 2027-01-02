@@ -41,9 +41,9 @@ modules:
         filename: deadbeef-static.tar.bz2
         only-arches:
           - x86_64
-        url: https://sourceforge.net/projects/deadbeef/files/Builds/1.10.3/linux/deadbeef-static_1.10.3-1_x86_64.tar.bz2/download
-        sha256: a5c42c4e445ec91c4a64e07791122c11c006cbb13230faed8e75e99b1ad35d4e
-        size: 9290315
+        url: https://sourceforge.net/projects/deadbeef/files/Builds/1.11.0/linux/deadbeef-static_1.11.0-4_x86_64.tar.bz2/download
+        sha256: c4f016ae313097409bf3b235177ae105093552d1ae6ba5bed1bd6cb00d00161d
+        size: 12007058
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

@@ -56,9 +56,9 @@ modules:
         filename: tether.deb
         only-arches:
           - x86_64
-        url: https://github.com/zackb/tether/releases/download/v0.3.9/tether_0.3.9_amd64.ubuntu26.04.deb
-        sha256: b94660b452c65aeac1fe85e7ccf71654f25c1824d2bdaf5ed105b8925fb6d907
-        size: 11028990
+        url: https://github.com/zackb/tether/releases/download/v0.3.13/tether_0.3.13_amd64.ubuntu26.04.deb
+        sha256: ac8ae4f9ec0c0bc6d19f8cf70d0f6273346062e7ecdd597d4a96721148e77a22
+        size: 8849558
       # END MANAGED EXTRA-DATA
       # The runtime lacks gtk-layer-shell (the pairing prompt, tether-dialog)
       # and btmgmt (reads whether the adapter has Secure Connections enabled).

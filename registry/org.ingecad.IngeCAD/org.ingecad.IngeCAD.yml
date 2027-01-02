@@ -66,9 +66,9 @@ modules:
         filename: ingecad.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/ingelibre/ingecad/releases/download/v0.8.0/IngeCAD-0.8.0-linux-x86_64.tar.gz
-        sha256: 3d22956ba21502c4308ab3b02dd44b1951dc24e9e3fb15aa5f716a7c63a8c622
-        size: 142781075
+        url: https://github.com/ingelibre/ingecad/releases/download/v0.8.3/IngeCAD-0.8.3-linux-x86_64.tar.gz
+        sha256: 4ffba0a3aadcae40ad7fe1b18d8828fc550ac083ee2d392f5c652b41c6f87737
+        size: 149377164
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

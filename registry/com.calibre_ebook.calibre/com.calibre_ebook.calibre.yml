@@ -87,16 +87,16 @@ modules:
         filename: calibre.txz
         only-arches:
           - x86_64
-        url: https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-9.20.0-x86_64.txz
-        sha256: 7627722d7357a35fa5bf5524ea5f9ae2f11a08b46a9ec58d3120aa6412fa700e
-        size: 249492196
+        url: https://github.com/kovidgoyal/calibre/releases/download/v9.22.0/calibre-9.22.0-x86_64.txz
+        sha256: b8476b70f8aa4128e838d733b88d1fc1ee803cedcb1c0ad1d439c9cd8432630f
+        size: 250877836
       - type: extra-data
         filename: calibre-arm64.txz
         only-arches:
           - aarch64
-        url: https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-9.20.0-arm64.txz
-        sha256: 6c4edc6946a2582281a8759e40b156ae22cf53de357acfc5d8c989205a98661b
-        size: 234198436
+        url: https://github.com/kovidgoyal/calibre/releases/download/v9.22.0/calibre-9.22.0-arm64.txz
+        sha256: 4aaa4bc5c3c3950e60305fecc9c71651c5c01f37f0bc81e3ab1dcb126cd07e53
+        size: 235459780
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

@@ -38,9 +38,9 @@ modules:
         filename: hestia.deb
         only-arches:
           - x86_64
-        url: https://github.com/engdennylsonsantos-cloud/Hestia/releases/download/v0.2.7/Hestia_0.2.7_amd64.deb
-        sha256: 7f0961b39001dc3558cea8d24fdce4aa3a006d1e87da4a6099d8936f69980c0f
-        size: 13532208
+        url: https://github.com/engdennylsonsantos-cloud/Hestia/releases/download/v0.3.0/Hestia_0.3.0_amd64.deb
+        sha256: 38913a8e64ebdd36c25337b0c1d3b9e38ce895503bd667bafca0a30d8e601d15
+        size: 250258736
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

@@ -39,16 +39,16 @@ modules:
         filename: nano.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/SELECT-stupidity-FROM-discord/NanoYomi/releases/download/v0.3.0/nano-linux-x64-portable.tar.gz
-        sha256: 12adedf4ae0f5460372efb4e488e15e446098819ab4172920c0a56951e82b802
-        size: 65276421
+        url: https://github.com/SELECT-stupidity-FROM-discord/NanoYomi/releases/download/v0.3.3/nano-linux-x64-portable.tar.gz
+        sha256: e6e95ef578374222e96de4d6c2fdfcec5940df9fa86ace980e6ba542d4e0c539
+        size: 66978803
       - type: extra-data
         filename: nano.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/SELECT-stupidity-FROM-discord/NanoYomi/releases/download/v0.3.0/nano-linux-arm64-portable.tar.gz
-        sha256: f6b703ab4b303ae653c489da0ac21603280660aa7be0fa8e5fccefff2f775074
-        size: 63804964
+        url: https://github.com/SELECT-stupidity-FROM-discord/NanoYomi/releases/download/v0.3.3/nano-linux-arm64-portable.tar.gz
+        sha256: 56345112b8712b60ce496d34cd706d2b53be3e704c0117f19888578e43b7290f
+        size: 65395503
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

@@ -43,16 +43,16 @@ modules:
         filename: craft-anything.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-linux-x86_64.tar.gz
-        sha256: 83ec0730c9117f399122b315c63ed4c3a8d31ac55bddd74cb8b33cd2f76ef704
-        size: 70371364
+        url: https://github.com/storytold/craft-anything/releases/download/v0.8.0/craft-anything-0.8.0-linux-x86_64.tar.gz
+        sha256: 88dee8e77ecc57283ca218fc2ae77a740c4517f6269ee60f566432038d7efe99
+        size: 77237523
       - type: extra-data
         filename: craft-anything.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-linux-aarch64.tar.gz
-        sha256: b4255ac806e2a598b9fc6dba4e8ed2190e49baafd2f68dd7e037f3294e472941
-        size: 67089499
+        url: https://github.com/storytold/craft-anything/releases/download/v0.8.0/craft-anything-0.8.0-linux-aarch64.tar.gz
+        sha256: 46899083330119aa954f8bd5c80bbc7e2ea3c82e1e664ff5b67a355d6ca245a2
+        size: 73394796
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

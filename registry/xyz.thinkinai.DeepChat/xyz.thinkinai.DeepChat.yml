@@ -63,16 +63,16 @@ modules:
         filename: deepchat.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-linux-x64.tar.gz
-        sha256: d48b634f73b32614480c805497809fca5207c4b64eb9151083ade02f19f3be37
-        size: 472473984
+        url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-x64.tar.gz
+        sha256: 10325ecf37ff0b05ffa30a3ec970ea24d6ed40aa2ffc03cc3ec3e24375ef6ebc
+        size: 473594734
       - type: extra-data
         filename: deepchat.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-linux-arm64.tar.gz
-        sha256: f59874905d9dd413febc22ab47393964481501a48893a8c3520dbfe671bccf0b
-        size: 438243600
+        url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-arm64.tar.gz
+        sha256: ad526db2b54327441a8dcdee8aae9658e213eab987fb9446ef0702df10256571
+        size: 439378659
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

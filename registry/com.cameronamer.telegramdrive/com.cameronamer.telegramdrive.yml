@@ -66,9 +66,9 @@ modules:
         filename: app.deb
         only-arches:
           - x86_64
-        url: https://github.com/caamer20/Telegram-Drive/releases/download/v4.2.1/Telegram.Drive_4.2.1_amd64.deb
-        sha256: a53840b59f4aa3655c3dd12205f444814ae84b481ece5407412f3f2114d1325a
-        size: 25265874
+        url: https://github.com/caamer20/Telegram-Drive/releases/download/v5.0.0/Telegram.Drive_5.0.0_amd64.deb
+        sha256: 16baf393994468b3d887fb1b3fa476ad21215c454bc755fc2ef1e7731813c029
+        size: 27675426
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
